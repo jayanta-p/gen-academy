@@ -1,0 +1,6 @@
+Field Title,Field Name,Data Type,Description
+Category,Category,text,Encounter related category
+Subcategory,Subcategory,text,Encounter related sub-category
+Major Diagnosis Category ,MDC_DESC,text,Major Diagnosis Category Description
+Percent of Transfers,TransferPercent,numeric,"Percent of patient encounters (i.e., disharges) who were transferred"
+Count of Transfers,TransferCount,numeric,"Number of patient encounters (i.e., disharges) who were transferred"

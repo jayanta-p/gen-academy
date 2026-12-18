@@ -1,0 +1,5 @@
+Field Title,Field Name,Data Type,Description
+Facility OSHPD ID,Oshpd_Id9,text,OSHPD ID of facility
+Facility Name,Facility_Name,text,Name of faciliity
+Major Diagnosis Category ,MDC_DESC,text,Major Diagnosis Category Discription
+Number of Encounters,Count,numeric,"Number of patient encounters (i.e., disharges) who were transferred"

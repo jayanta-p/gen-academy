@@ -1,0 +1,59 @@
+[project]
+name = "transferiq"
+version = "0.1.0"
+description = "TransferIQ retrospective hospital transfer analytics"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "streamlit>=1.68.0",
+]
+
+[build-system]
+requires = ["uv_build==0.13.15"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --strict-config --import-mode=importlib"
+markers = [
+    "ui: Streamlit application behavior",
+    "unit: isolated analytical and transformation behavior",
+    "smoke: verify essential environment and application behavior",
+    "validation: source schema and value checks",
+    "integrity: aggregation and relationship safeguards",
+    "integration: verify workbook ingestion through reporting",
+    "regression: published release expectations",
+    "requires_source_data: requires original HCAI workbooks",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "N", "UP", "B", "C4", "PT", "RUF100"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src"]
+strict = true
+
+[tool.coverage.run]
+branch = true
+source = ["src/transferiq"]
+
+[tool.coverage.report]
+show_missing = true
+precision = 2
+
+[dependency-groups]
+dev = [
+    "coverage>=7.18.0",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

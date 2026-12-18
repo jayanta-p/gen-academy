@@ -1,0 +1,4 @@
+Field Title,Field Name,Data Type,Description
+Major Diagnosis Category ,MDC_DESC,text,Major Diagnosis Category Description
+Outcome,Outcome,text,the type of outcome
+Outcome Value,Value,numeric,The value of the outcome
